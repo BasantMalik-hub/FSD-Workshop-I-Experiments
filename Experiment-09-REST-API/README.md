@@ -20,7 +20,7 @@ node server.js
 | DELETE | `/students/:id` | Delete a student |
 
 ## Result
-Observed REST API responses against local MongoDB (`mongodb://127.0.0.1:27017/studentDB`) on port `3000`:
+Observed REST API responses using `curl.exe -i` against local MongoDB (`mongodb://127.0.0.1:27017/studentDB`) on port `3000`:
 
 1. **`POST /students`** (`201 Created`) — `output/Experiment-09-POST.png`:
    ```json

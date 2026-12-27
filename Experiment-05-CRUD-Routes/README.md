@@ -8,14 +8,14 @@ Create in-memory CRUD routes for `GET`, `POST`, `PUT`, and `DELETE` requests usi
 cd Experiment-05-CRUD-Routes
 node server.js
 ```
-Test in Postman:
+Test with `curl` (or an equivalent API client):
 - `GET http://localhost:3000/students`
 - `POST http://localhost:3000/students` with JSON `{"name":"Diya","age":21}`
 - `PUT http://localhost:3000/students/{id}` with JSON `{"name":"Diya Sharma","age":22}`
 - `DELETE http://localhost:3000/students/{id}`
 
 ## Result
-Observed HTTP responses against `http://localhost:3000/students`:
+Observed HTTP responses using `curl.exe -i` against `http://localhost:3000/students`:
 
 1. **`GET /students`** (`200 OK`) — `output/Experiment-05-GET.png`:
    ```json

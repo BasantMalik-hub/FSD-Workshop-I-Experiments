@@ -8,7 +8,7 @@ Create a basic HTTP server using `http.createServer()` that responds with `Hello
 cd Experiment-03-HTTP-Server
 node server.js
 ```
-Open `http://localhost:3000` in a browser or Postman to verify status `200 OK`, `Content-Type: text/plain; charset=utf-8`, and `X-Workshop: FSD-Workshop-I`.
+Test `http://localhost:3000` with `curl` (e.g. `curl.exe -i http://localhost:3000`) or in a browser/API client to verify status `200 OK`, `Content-Type: text/plain; charset=utf-8`, and `X-Workshop: FSD-Workshop-I`.
 
 ## Result
 Observed response from `curl.exe -i http://localhost:3000` while running `node server.js`:

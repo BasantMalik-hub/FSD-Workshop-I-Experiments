@@ -32,4 +32,4 @@
 | 12 | Student Management System Using MERN, Docker and Render (Value Added) | `Experiment-12-MERN-Student-System/` |
 
 ## Output Evidence
-All terminal, browser, MongoDB, and Postman screenshots are stored in the `output/` directory (`Experiment-01.png` through `Experiment-12.png`).
+Terminal, browser and MongoDB screenshots are in the `output/` directory. API tests were run with `curl`; Experiments 5 and 9 have separate GET, POST, PUT and DELETE screenshots.
