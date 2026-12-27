@@ -10,6 +10,10 @@
 - **Branch:** Electronics and Communication Engineering (ECE)
 - **GitHub:** [BasantMalik-hub](https://github.com/BasantMalik-hub)
 
+## Live Demo (Experiment 12)
+- **App:** https://fsd-student-management-frontend.onrender.com
+- *Hosted on Render's free tier, so it may take a little while to load after being idle.*
+
 ## Repository Index
 
 | Exp. No. | Experiment Title | Folder |
