@@ -14,9 +14,9 @@ git push -u origin main
 ```
 
 ## Result
-Verified live repository at `https://github.com/BasantMalik-hub/FSD-Workshop-I-Experiments.` (remote `https://github.com/BasantMalik-hub/FSD-Workshop-I-Experiments..git`):
+Verified live repository at `https://github.com/BasantMalik-hub/FSD-Workshop-I-Experiments` (remote `https://github.com/BasantMalik-hub/FSD-Workshop-I-Experiments.git`):
 
 - HTTP status `200 OK`.
-- `README.md`, `.gitignore`, `output/`, and sequential folders `Experiment-01-Event-Loop/` through `Experiment-09-REST-API/` are visible on GitHub with sequential per-experiment commit history (`01` → `09`).
+- `README.md`, `.gitignore`, `output/`, and all 12 sequential experiment folders (`Experiment-01-Event-Loop/` through `Experiment-12-MERN-Student-System/`) are visible on GitHub with sequential per-experiment commit history (`01` → `12`).
 - Confirmed `node_modules/` and `.env` are **NOT** present on GitHub (only `.env.example` templates are committed).
 - Genuine GitHub repository screenshot saved to `output/Experiment-10.png`.
