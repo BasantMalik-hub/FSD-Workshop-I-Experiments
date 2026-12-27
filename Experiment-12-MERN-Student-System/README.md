@@ -31,8 +31,8 @@ Deployed and verified end-to-end on **Render (Free tier)** + **MongoDB Atlas (`C
   - Build command: `npm install && npm run build` | Publish directory: `dist`
   - Environment variable: `VITE_API_BASE_URL=https://fsd-student-api-backend.onrender.com`
 - **End-to-End Persistence Test (Live):**
-  - Added student `ECE120 - Priya Nair (21) - ECE` through the deployed frontend form.
-  - Refreshed `https://fsd-student-management-frontend.onrender.com` and confirmed `ECE120 - Priya Nair (21) - ECE` persisted from MongoDB Atlas (`GET /api/students` → `200 OK`, no CORS errors).
+  - **Add & View:** Added student `ECE120 - Priya Nair (21) - ECE` through the deployed frontend form, refreshed `https://fsd-student-management-frontend.onrender.com`, and confirmed it persisted from MongoDB Atlas (`GET /api/students` → `200 OK`, no CORS errors).
+  - **Delete:** Added temporary student `TMP999 - Temp Delete Test (20) - ECE`, refreshed to confirm it persisted alongside `ECE120`, clicked **Delete** on `TMP999` (status message: `Student deleted`), refreshed again, and confirmed `TMP999` remained deleted while `ECE120 - Priya Nair (21) - ECE` stayed intact.
   - Genuine browser screenshot saved to `output/Experiment-12.png`.
 
 ### Local & Docker Build Verification
