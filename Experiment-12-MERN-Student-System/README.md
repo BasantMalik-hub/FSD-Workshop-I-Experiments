@@ -23,13 +23,15 @@ npm run dev
 Deployed and verified end-to-end on **Render (Free tier)** + **MongoDB Atlas (`Cluster0`, M0 Free)**, as well as locally:
 
 ### Live Deployment
-- **Backend Web Service (Docker, Free):** `https://fsd-student-api-backend.onrender.com`
-  - Environment variables: `MONGODB_URI` (Atlas `studentDB`), `CLIENT_ORIGIN=https://fsd-student-management-frontend.onrender.com`
-  - Logs confirmed: `MongoDB connected`, `Backend running on port 10000`, `Your service is live`.
-  - Health check `GET /health` returned `200 OK`: `{"status":"ok"}`.
-- **Frontend Static Site (Free):** `https://fsd-student-management-frontend.onrender.com`
+- **Frontend App (UI):** https://fsd-student-management-frontend.onrender.com (Static Site, Free)
   - Build command: `npm install && npm run build` | Publish directory: `dist`
   - Environment variable: `VITE_API_BASE_URL=https://fsd-student-api-backend.onrender.com`
+- **Backend API (Docker, Free):** https://fsd-student-api-backend.onrender.com
+  - Environment variables: `MONGODB_URI` (Atlas `studentDB`), `CLIENT_ORIGIN=https://fsd-student-management-frontend.onrender.com`
+  - Logs confirmed: `MongoDB connected`, `Backend running on port 10000`, `Your service is live`.
+  - **Health Check:** https://fsd-student-api-backend.onrender.com/health → `200 OK` (`{"status":"ok"}`)
+  - **Students API:** https://fsd-student-api-backend.onrender.com/api/students → `200 OK` (JSON list from MongoDB Atlas)
+  - *Note: Visiting the backend root `/` directly returns Express's default `Cannot GET /` because only `/health` and `/api/students` routes are defined—use the frontend URL above for the UI.*
 - **End-to-End Persistence Test (Live):**
   - **Add & View:** Added student `ECE120 - Priya Nair (21) - ECE` through the deployed frontend form, refreshed `https://fsd-student-management-frontend.onrender.com`, and confirmed it persisted from MongoDB Atlas (`GET /api/students` → `200 OK`, no CORS errors).
   - **Delete:** Added temporary student `TMP999 - Temp Delete Test (20) - ECE`, refreshed to confirm it persisted alongside `ECE120`, clicked **Delete** on `TMP999` (status message: `Student deleted`), refreshed again, and confirmed `TMP999` remained deleted while `ECE120 - Priya Nair (21) - ECE` stayed intact.
